@@ -126,6 +126,26 @@ button:active { transform: translateY(1px); }
 
 }
 
+/* links */
+.bloglinks {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: clamp(10rem, 50%, 90rem);
+  align-items: flex-start;
+
+  a {
+    font-size: clamp(1rem, 3vw, 1.5rem);
+    text-decoration: none;
+    color: rgb(168, 181, 249);
+    font-family: "Perpetua", "Times New Roman", serif;
+    padding: 0.5rem 0.6rem;
+    border-radius: 6px;
+    text-align: center;
+    cursor: pointer;
+  }
+}
+
 
 
 /* @media (width: clamp(8rem, 30%, 30rem)) {

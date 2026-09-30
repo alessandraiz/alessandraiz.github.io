@@ -31,8 +31,8 @@ p {
 /*named elements*/
 
 .flowers {
-  background-image: url('flowers.gif');
-  background-size: 40%;
+  background-image: url('images_index/flowers.gif');
+  background-size: 30%;
 }
 
 .buttons {
